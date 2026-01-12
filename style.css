@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+.screen {
+  display: none;
+  background: white;
+  padding: 20px;
+  max-width: 500px;
+  margin: auto; 
+  border-radius: 8px;
+}
+.screen.active {
+  display: block;
+}
+input, select, button {
+  display:block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+button {
+  cursor: pointer;
+}
+.error {
+  color: red;
+}
+.option-btn {
+  margin: 5px 0;
+}
+.correct {
+  background-color: #8bc34a;
+}
+.wrong {
+  background-color: #f44336;
+}

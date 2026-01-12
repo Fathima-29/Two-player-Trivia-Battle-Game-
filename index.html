@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Two Player Trivia Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="screenSetup" class="screen active">
+    <h1>Player Setup</h1>
+    <input type="text" id="player1" placeholder="Player 1 Name">
+    <input type="text" id="player2" placeholder="Player 2 Name"> 
+    <p id="setupError" class="error"></p>
+    <button id="startgameBtn">Start Game</button>
+  </div>
+  <div id="screenCategory" class="screen">
+    <h2 id="roundNumber">Round 1</h2>
+    <select id="categorySelect"></select>
+    <button id="startroundBtn">Start Round</button>
+  </div>
+  <div id="screenGameplay" class="screen">
+    <h3 id="gameInfo"></h3>
+    <p id="scores"></p>
+    <h4 id="questionText"></h4>
+    <div id="options"></div>
+    <p id="answerResult"></p>
+    <button id="nextBtn" disabled>Next</button>
+  </div>
+  <div id="screenSummary" class="screen">
+    <h2>Round Completed</h2>
+    <button id="nextroundBtn">Next Round</button>
+    <button id="endgameBtn">End Game</button>
+  </div>
+  <div id="screenResult" class="screen">
+    <h2>Final Result</h2>
+    <p id="finalscoreP1"></p>
+    <p id="finalscoreP2"></p>
+    <h3 id="winner"></h3>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
